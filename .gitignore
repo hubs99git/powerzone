@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Remotion (added ahead of the build)
+node_modules/
+dist/
+out/
+.remotion/
+
+# Rendered videos are outputs, not source
+videos/
+*.mp4
+
+# Personal and local-only BMad state (BMad also ignores these under _bmad/custom/)
+_bmad/custom/*.user.toml
+_bmad/render/
+
+# Editor and env
+.vscode/
+.idea/
+.env
+.env.*
